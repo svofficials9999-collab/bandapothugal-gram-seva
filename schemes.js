@@ -1654,13 +1654,13 @@ window.GS_DATA = {
           "id": "skills-exam-coaching-coe-info",
           "t": "పరీక్షల కోచింగ్ - COE సమాచారం (ఇది టెక్నికల్ కోర్సు కాదు)",
           "e": "Exam Coaching - COE Info (not a technical course)",
-          "d": "తెలంగాణ సోషల్ వెల్ఫేర్ రెసిడెన్షియల్ (TGSWREIS) COE కేంద్రాల్లో JEE/NEET వంటి పరీక్షలకు ఇంటిగ్రేటెడ్ కోచింగ్ ఉందని, ప్రవేశ పరీక్ష ద్వారా ఎంపిక అవుతారని అధికారిక పేజీ చెబుతోంది. 10వ తర్వాత ఎవరికి అర్హత, ఉచితమా కాదా, ఇప్పుడు ప్రవేశాలు జరుగుతున్నాయా - ఇవి మాకు నిర్ధారించలేదు; కొత్త నోటిఫికేషన్ కోసం పేజీ చూడండి.",
-          "de": "The official page says TGSWREIS COE centres run integrated coaching for exams like JEE/NEET, with selection through an entrance test. Whether entry is after Class 10, whether it is free, and whether admissions are open now - none of this is verified by us; watch the page for new notifications.",
-          "bt": "COE పేజీ చూడండి",
-          "be": "See COE page",
-          "s": "https://tgswreis.telangana.gov.in/coe.php",
+          "d": "తెలంగాణ సోషల్ వెల్ఫేర్ రెసిడెన్షియల్ (TGSWREIS) అధికారిక పోర్టల్ హోమ్‌పేజీలో COE కేంద్రాల జాబితా, సంప్రదింపు వివరాలు, నోటీసులు ఉంటాయి. COE లో JEE/NEET వంటి పరీక్షల కోచింగ్, ప్రవేశ పరీక్ష, 10వ తర్వాత ఎవరికి అర్హత, ఉచితమా కాదా, ఇప్పుడు ప్రవేశాలు జరుగుతున్నాయా - ఇవి మాకు నిర్ధారించలేదు; ప్రత్యేక COE పేజీ ఇప్పుడు అందుబాటులో లేదు, కొత్త నోటిఫికేషన్ కోసం పోర్టల్ చూడండి.",
+          "de": "The official TGSWREIS portal home page lists the COE campuses with contact details and notices. The coaching for exams like JEE/NEET, the entrance test, whether entry is after Class 10, whether it is free, and whether admissions are open now - none of this is verified by us. The separate COE page is no longer available, so watch the portal for new notifications.",
+          "bt": "TGSWREIS పోర్టల్ చూడండి",
+          "be": "Open TGSWREIS portal",
+          "s": "https://tgswreis.telangana.gov.in/",
           "sn": "tgswreis.telangana.gov.in",
-          "u": "23-10-2026"
+          "u": "09-12-2026"
         },
         {
           "id": "skills-pmkvy-skill-course-disco",
