@@ -12,3 +12,7 @@
 ## v102 - reliable icons across devices
 - Launch visual review found missing system emoji glyphs in headings and action labels. Replaced decorative glyph rendering through a shared local inline-vector layer, including dynamically opened cards, notices and course views. Text/action labels, form values, speech content and all existing behavior remain intact. No external font dependency added.
 - Repeated full functional/mobile layout suites, source structural gate, first-offline tests and automatic upgrade checks. Inspected corrected banking, complaint and calendar pixels before deployment.
+
+## v103 - 9 December 2026: dead COE link repointed
+- tgswreis.telangana.gov.in/coe.php returns 404 (the site was redesigned; coefaculty.php and /content/coe-info also do not carry COE information). Card skills-exam-coaching-coe-info now opens the live portal home https://tgswreis.telangana.gov.in/ (HTTP 200), which lists the COE campuses with contacts and notices.
+- Wording changed to match what that page shows: JEE/NEET coaching, entrance test, eligibility, fees and admissions are not verified by us. Button text and verified date updated. Cache bumped to gramseva-v103 and the release data hash updated.
