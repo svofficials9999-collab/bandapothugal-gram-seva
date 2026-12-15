@@ -1,6 +1,6 @@
 window.GS_DATA = {
-  "built": "26-10-2026",
-  "releaseDate": "26-10-2026",
+  "built": "16-12-2026",
+  "releaseDate": "16-12-2026",
   "village": {
     "te": "బండపోతుగల్ గ్రామం • చిలిపిచెడ్ మండలం • మెదక్ జిల్లా • నార్సాపూర్ నియోజకవర్గం",
     "en": "Bandapothugal village · Chilpched Mandal · Medak district · Narsapur constituency"
@@ -255,6 +255,18 @@ window.GS_DATA = {
           "s": "https://peddapalli.telangana.gov.in/scheme/yuva-vikasam/",
           "sn": "peddapalli.telangana.gov.in",
           "u": "25-10-2026",
+          "bt": "అధికారిక సమాచారం",
+          "be": "Official information"
+        },
+        {
+          "id": "student-emrs-class6-admission-2027-28",
+          "t": "EMRS 6వ తరగతి ప్రవేశాలు 2027-28 - జాతీయ ప్రకటన",
+          "e": "EMRS Class VI admissions 2027-28 - national notification",
+          "d": "ఎక్లవ్య మాడల్ రెసిడెన్షియల్ స్కూల్స్ (EMRS) 6వ తరగతి ప్రవేశాలకు 2027-28 విద్యాసంవత్సరానికి సంబంధించిన జాతీయ టైమ్‌లైన్‌ను NESTS డిసెంబర్ 2, 2026న విడుదల చేసింది. నమోదు: డిసెంబర్ 15, 2026 నుంచి జనవరి 14, 2027 వరకు. అడ్మిట్ కార్డు జనవరి 25, 2027 నాటికి; ఎంపిక పరీక్ష (EMRSST) జనవరి 31, 2027; మొదటి మెరిట్ లిస్టు ఫిబ్రవరి 10, 2027 నాటికి; మొదటి లిస్టు ప్రవేశాలు ఫిబ్రవరి 26, 2027 వరకు; కొత్త విద్యాసంవత్సరం, బ్రిడ్జ్ కోర్సు ఏప్రిల్ 1, 2027 నుంచి. సర్క్యులర్‌లోని తేదీలన్నీ 'ఆ తేదీ లేదా అంతకు ముందు' అనే అర్థంలో ఉన్నాయి, ఇవి జాతీయ తేదీలు మాత్రమే. తెలంగాణ రాష్ట్ర EMRS సొసైటీ నోటీసు, పరీక్ష సమయం, పరీక్ష కేంద్రాలు, సీట్ల సంఖ్య ఇంకా అధికారికంగా నిర్ధారణ కాలేదు; సొసైటీ వెబ్‌సైట్‌లో ఇప్పటికీ గత చక్రపు సమాచారమే ఉంది. తాజా వివరాలకు https://tsemrs.telangana.gov.in/ చూడండి. తెలంగాణలో 23 EMRS ఉన్నాయి, మెదక్ జిల్లాలో ఒకటి లేదు - ఈ యాప్‌లో ఉండటం వల్ల స్థానిక పాఠశాల ఉందని లేదా మెదక్ జిల్లాకు సీట్లు ఉన్నాయని అనుకోకండి. మెదక్ జిల్లా విద్యార్థి బ్లాక్, జిల్లా, రాష్ట్ర కోటల్లో ఏ కోటా కింద దరఖాస్తు చేయాలో అధికారికంగా నిర్ధారణ కాలేదు; సొసైటీ హెల్ప్ డెస్క్ 040 2955 1662. ఈ సర్క్యులర్ ప్రధానంగా 6వ తరగతి గురించి; తెలంగాణలో వేరే తరగతులు తెరవలేదని దీని అర్థం కాదు. అర్హత, సీట్లు 2025-26 EMRS ప్రవేశ మార్గదర్శకాల ప్రకారం (ఈ సంవత్సరపు మార్గదర్శకాలు నిర్ధారించలేదు): ST విద్యార్థులు, మార్చి 31, 2027 నాటికి వయస్సు 10 నుంచి 13 సంవత్సరాలు. పని చేస్తున్న ప్రతి EMRSలో 6వ తరగతిలో 60 సీట్లు; అందులో ST 80% (48 సీట్లు) - బ్లాక్ 50%, జిల్లా 30%, రాష్ట్ర 20%. పాఠశాలల జాబితా: https://tsemrs.telangana.gov.in/schoolList.php ; ప్రవేశ మార్గదర్శకాలు: https://nests.tribal.gov.in/WriteReadData/RTF1984/1771225601.pdf ; సర్క్యులర్: https://nests.tribal.gov.in/WriteReadData/RTF1984/1796271609.pdf . ఈ యాప్ దరఖాస్తు చేయదు, సీటు హామీ ఇవ్వదు.",
+          "de": "NESTS released the national timeline for admission to Class VI in Eklavya Model Residential Schools (EMRS) for the academic year 2027-28 on 2 December 2026. Registration: 15 December 2026 to 14 January 2027. Admit card by 25 January 2027; EMRS Selection Test (EMRSST) 31 January 2027; first merit list by 10 February 2027; admission of first-list students up to 26 February 2027; new academic session and bridge course from 1 April 2027. Every date in the circular is 'on or before', and these are national dates only. The Telangana State EMRS Society notice, exam time, exam centres and seat numbers are not officially confirmed yet; the society website still shows the last cycle. Check https://tsemrs.telangana.gov.in/ for the current details. Telangana has 23 EMRS and none in Medak district - do not assume from this app that there is a local school or Medak district seats. Which quota (block, district or state) a Medak-district student applies under is not officially confirmed; the society help desk is 040 2955 1662. Class VI is the main intake in this circular; it does not mean no other class is open in Telangana. Eligibility and seats are per the EMRS admission guidelines for 2025-26 (the current-year edition is not verified): ST students, age 10 to 13 as on 31 March 2027. 60 Class VI seats in each functional EMRS, of which ST 80% (48 seats) - block 50%, district 30%, state 20%. School list: https://tsemrs.telangana.gov.in/schoolList.php ; admission guidelines: https://nests.tribal.gov.in/WriteReadData/RTF1984/1771225601.pdf ; circular: https://nests.tribal.gov.in/WriteReadData/RTF1984/1796271609.pdf . This app does not apply or guarantee a seat.",
+          "s": "https://nests.tribal.gov.in/WriteReadData/RTF1984/1796271609.pdf",
+          "sn": "nests.tribal.gov.in",
+          "u": "16-12-2026",
           "bt": "అధికారిక సమాచారం",
           "be": "Official information"
         }

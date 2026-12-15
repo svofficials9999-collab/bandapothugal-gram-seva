@@ -1,5 +1,27 @@
 {
   "schema": 1,
-  "checked": "2026-10-24",
-  "items": []
+  "checked": "2026-12-15",
+  "items": [
+    {
+      "id": "emrs-class6-admission-2027-28",
+      "revision": "r1",
+      "te": "EMRS 6వ తరగతి ప్రవేశాలు 2027-28 - జాతీయ ప్రకటన",
+      "en": "EMRS Class VI admissions 2027-28 - national notification",
+      "summaryTe": "జాతీయ తేదీలు (NESTS సర్క్యులర్, డిసెంబర్ 2, 2026): నమోదు 15 డిసెంబర్ 2026 - 14 జనవరి 2027; ఎంపిక పరీక్ష 31 జనవరి 2027; మొదటి మెరిట్ లిస్టు 10 ఫిబ్రవరి 2027 నాటికి. ఇవి జాతీయ తేదీలు మాత్రమే - తెలంగాణ EMRS సొసైటీ నోటీసు, పరీక్ష సమయం, కేంద్రాలు, సీట్ల సంఖ్య ఇంకా అధికారికంగా నిర్ధారణ కాలేదు (https://tsemrs.telangana.gov.in/). తెలంగాణలో 23 EMRS, మెదక్ జిల్లాలో ఒకటి లేదు; మెదక్ విద్యార్థి కోటా అధికారికంగా నిర్ధారణ కాలేదు, హెల్ప్ డెస్క్ 040 2955 1662. 6వ తరగతి ప్రధాన ప్రవేశం; వేరే తరగతులు లేవని అర్థం కాదు. అర్హత (2025-26 మార్గదర్శకాలు): ST విద్యార్థులు, 31 మార్చి 2027 నాటికి 10-13 సంవత్సరాలు; ప్రతి EMRSలో 60 సీట్లు, ST 80% - బ్లాక్ 50%, జిల్లా 30%, రాష్ట్ర 20%.",
+      "summaryEn": "National dates (NESTS circular dated 2 December 2026): registration 15 December 2026 to 14 January 2027; selection test 31 January 2027; first merit list by 10 February 2027. These are national dates only - the Telangana EMRS Society notice, exam time, centres and seat numbers are not officially confirmed yet (https://tsemrs.telangana.gov.in/). Telangana has 23 EMRS and none in Medak district; the quota for a Medak-district student is not officially confirmed, help desk 040 2955 1662. Class VI is the main intake; this does not mean other classes are closed. Eligibility (2025-26 guidelines): ST students, age 10 to 13 as on 31 March 2027; 60 seats per EMRS, ST 80% - block 50%, district 30%, state 20%.",
+      "source": "https://nests.tribal.gov.in/WriteReadData/RTF1984/1796271609.pdf",
+      "quote": "With reference to the above subject, it is to inform that the timeline (Annexure I) for conducting admission to Class VI in Eklavya Model Residential Schools (EMRSs) for the Academic Year 2027–28 is hereby forwarded for necessary action and compliance. ... Annexure I: Start Date of Registration / Filling of Forms (online/offline) 15-12-2026; Last Date of Registration 14-01-2027; Conduct of EMRS Selection Test (EMRSST) 31-01-2027; Beginning of New Academic Session 01-04-2027; Starting of Bridge Course for Newly Admission Students 01-04-2027.",
+      "published": "2026-12-02",
+      "checked": "2026-12-15",
+      "category": "scheme",
+      "cost": "free",
+      "sectionIds": [
+        "student"
+      ],
+      "applicationStart": "2026-12-15",
+      "applicationEnd": "2027-01-14",
+      "courseStart": "2027-04-01",
+      "expires": "2027-01-14"
+    }
+  ]
 }
