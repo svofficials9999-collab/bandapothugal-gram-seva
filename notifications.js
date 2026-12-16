@@ -2,7 +2,7 @@
 (function(root){
 'use strict';
 const KEY='gs.notice.read.v1';
-function official(url){try{const u=new URL(url);return u.protocol==='https:' && (/(^|\.)(gov\.in|nic\.in)$/.test(u.hostname)||['sbi.bank.in','bankofbaroda.bank.in','www.unionbankofindia.bank.in'].includes(u.hostname));}catch(e){return false;}}
+function official(url){try{const u=new URL(url);return u.protocol==='https:' && (/(^|\.)(gov\.in|nic\.in|nptel\.ac\.in)$/.test(u.hostname)||['sbi.bank.in','bankofbaroda.bank.in','www.unionbankofindia.bank.in'].includes(u.hostname));}catch(e){return false;}}
 function validDate(d){return typeof d==='string' && /^\d{4}-\d{2}-\d{2}$/.test(d) && !Number.isNaN(Date.parse(d+'T00:00:00Z')) && new Date(d+'T00:00:00Z').toISOString().slice(0,10)===d;}
 function cleanFeed(data,today){
  if(!data || data.schema!==1 || !Array.isArray(data.items)) throw Error('Invalid notification feed');

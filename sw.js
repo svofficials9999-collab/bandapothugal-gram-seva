@@ -1,7 +1,7 @@
-const CACHE = 'gramseva-v104';
+const CACHE = 'gramseva-v105';
 const BASE=new URL('./',self.location).pathname;
-const DATA_SHA='d0ac11a15cf1f37096e9f09094ba3d6a9b2781c727654ab168315ab8a5cc53f8';
-const ASSETS = ['./','./index.html','./schemes.js?v=104','./manifest.webmanifest?v=102','./icon.svg','./icon-192-v3.png','./icon-512-v3.png','./icon-maskable-v3.png','./apple-touch-icon-v3.png','./details.js?v=102','./search.js?v=102','./directory.js?v=102','./notifications.js?v=102','./notifications.json','./resources.js?v=102','./utilities.js?v=102','./fonts/Ramabhadra-Regular.ttf','./creative-data.js?v=102','./creative.js?v=102','./creative.css?v=102'];
+const DATA_SHA='09968231f37a1815dc6a7b8dae3764524348b943306aecb29d09d6c0f78f05f1';
+const ASSETS = ['./','./index.html','./schemes.js?v=105','./manifest.webmanifest?v=102','./icon.svg','./icon-192-v3.png','./icon-512-v3.png','./icon-maskable-v3.png','./apple-touch-icon-v3.png','./details.js?v=102','./search.js?v=102','./directory.js?v=102','./notifications.js?v=102','./notifications.json','./resources.js?v=102','./utilities.js?v=102','./fonts/Ramabhadra-Regular.ttf','./creative-data.js?v=102','./creative.js?v=102','./creative.css?v=102'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{
  const entries=await Promise.all(ASSETS.map(async path=>{const r=await fetch(new Request(path,{cache:'reload'}));if(!r.ok)throw Error('Incomplete release');if(path.startsWith('./schemes.js')){const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',await r.clone().arrayBuffer())),b=>b.toString(16).padStart(2,'0')).join('');if(hash!==DATA_SHA)throw Error('Release data has not propagated')}return[path,r]}));
  const c=await caches.open(CACHE);await Promise.all(entries.map(([path,r])=>c.put(path,r)));await self.skipWaiting();

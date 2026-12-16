@@ -1728,6 +1728,18 @@ window.GS_DATA = {
               "url": "https://medak.telangana.gov.in/schemes/"
             }
           ]
+        },
+        {
+          "id": "skills-nptel-jan-2027-enrolment",
+          "t": "NPTEL ఆన్‌లైన్ కోర్సులు - జనవరి 2027 సెమిస్టర్ నమోదు ప్రారంభం",
+          "e": "NPTEL online courses - January 2027 semester enrolment is open",
+          "d": "NPTEL (IIT లు నిర్వహించే ఆన్‌లైన్ కోర్సులు) జనవరి 2027 సెమిస్టర్ కోర్సుల నమోదు ప్రారంభమైంది. అధికారిక పేజీలో స్థితి \"Upcoming (Enrollment Open)\". కోర్సు ప్రారంభం 17 జనవరి 2027, నమోదు చివరి తేదీ 25 జనవరి 2027, పరీక్ష నమోదు చివరి తేదీ 11 ఫిబ్రవరి 2027, పరీక్ష తేదీలు 19 మార్చి 2027 నుండి 24 ఏప్రిల్ 2027 మధ్య. కొన్ని కోర్సులు 14 ఫిబ్రవరి 2027న ప్రారంభమవుతాయి - నమోదు 15 ఫిబ్రవరి 2027 వరకు, పరీక్ష నమోదు 11 మార్చి 2027 వరకు. ఈ లిస్టింగ్‌లో కోర్సు ఫీజు ఇవ్వలేదు; పరీక్ష నమోదు విడిగా ఉంటుంది. నమోదు NPTEL సైట్‌లోనే చేయాలి - ఈ యాప్ నమోదు చేయదు.",
+          "de": "NPTEL (online courses run by the IITs) has opened enrolment for the January 2027 semester courses. The official page shows the status \"Upcoming (Enrollment Open)\". Courses start on 17 January 2027, the last date to register is 25 January 2027, the last date for exam registration is 11 February 2027, and the exams run between 19 March 2027 and 24 April 2027. Some courses start on 14 February 2027 - registration until 15 February 2027 and exam registration until 11 March 2027. This listing does not give a course fee; exam registration is separate. Registration happens only on the NPTEL site - this app does not register you.",
+          "bt": "NPTEL సైట్ తెరవండి",
+          "be": "Open the NPTEL site",
+          "s": "https://onlinecourses.nptel.ac.in/",
+          "sn": "onlinecourses.nptel.ac.in",
+          "u": "16-12-2026"
         }
       ]
     },
@@ -2045,6 +2057,18 @@ window.GS_DATA = {
               "url": "https://nstiwhyderabad.dgt.gov.in/fee-structure"
             }
           ]
+        },
+        {
+          "id": "paidcourses-nielit-virtual-academy-fees",
+          "t": "NIELIT వర్చువల్ అకాడమీ కోర్సులు - కోర్సు వారీగా ఫీజు",
+          "e": "NIELIT Virtual Academy courses - fee for each course",
+          "d": "NIELIT వర్చువల్ అకాడమీ (NVA) కేటలాగ్‌లో డిసెంబర్ 16, 2026 నాటికి 26 కోర్సులు ఉన్నాయి; ప్రతి కోర్సుకు ఫీజు ఇవ్వబడింది. ఉచితం: Introduction to Python. ₹59 చొప్పున: Introduction to Generative AI, Introduction to IoT Data Analyst, Introduction to Agentic AI, Introduction to NoSQL. ₹600 చొప్పున: Certificate Course in AI and ML using Python, Certificate Course in React-JS, Certificate Course in Front-End Development, Introduction to FPGA Prototyping using Verilog HDL, Introduction to VLSI Fundamentals, Introduction to Static Timing Analysis, Introduction to Device Driver Development, Introduction to Verilog Programming. ఆన్‌లైన్ ఇంటర్న్‌షిప్ ప్రోగ్రాములు 13 - ₹499: Linux Server Administration, AWS, MySQL, Front End Development; ₹999: DevOps, Tableau, Cyber Security, Agentic AI, Cloud Computing, HLS Programming, RTL Design using Verilog HDL, IoT Data Analysis, Embedded C. మొత్తం పోర్టల్ ఉచితం కాదు. కోర్సు ఎంచుకునే ముందు ఆ కోర్సు పేజీలో ఫీజు, సర్టిఫికెట్ నిబంధనలు చూసుకోండి. ఈ యాప్ నమోదు చేయదు, చెల్లింపు చేయదు. ఫీజు వివరాలు డిసెంబర్ 16, 2026 నాటివి.",
+          "de": "The NIELIT Virtual Academy (NVA) catalogue listed 26 courses as on 16 December 2026, every one with a fee. Free: Introduction to Python. Rs 59 each: Introduction to Generative AI, Introduction to IoT Data Analyst, Introduction to Agentic AI, Introduction to NoSQL. Rs 600 each: Certificate Course in AI and ML using Python, Certificate Course in React-JS, Certificate Course in Front-End Development, Introduction to FPGA Prototyping using Verilog HDL, Introduction to VLSI Fundamentals, Introduction to Static Timing Analysis, Introduction to Device Driver Development, Introduction to Verilog Programming. 13 online internship programmes - Rs 499: Linux Server Administration, AWS, MySQL, Front End Development; Rs 999: DevOps, Tableau, Cyber Security, Agentic AI, Cloud Computing, HLS Programming, RTL Design using Verilog HDL, IoT Data Analysis, Embedded C. The portal is not free overall. Check the fee and certificate conditions on the course page before choosing. This app does not register you or pay. Fees as on 16 December 2026.",
+          "bt": "కేటలాగ్ తెరవండి",
+          "be": "Open the catalogue",
+          "s": "https://nva.nielit.gov.in/courses.php",
+          "sn": "nva.nielit.gov.in",
+          "u": "16-12-2026"
         }
       ]
     },
