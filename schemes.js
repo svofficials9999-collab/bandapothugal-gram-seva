@@ -1,6 +1,6 @@
 window.GS_DATA = {
-  "built": "16-12-2026",
-  "releaseDate": "16-12-2026",
+  "built": "17-12-2026",
+  "releaseDate": "17-12-2026",
   "village": {
     "te": "బండపోతుగల్ గ్రామం • చిలిపిచెడ్ మండలం • మెదక్ జిల్లా • నార్సాపూర్ నియోజకవర్గం",
     "en": "Bandapothugal village · Chilpched Mandal · Medak district · Narsapur constituency"
@@ -1733,13 +1733,13 @@ window.GS_DATA = {
           "id": "skills-nptel-jan-2027-enrolment",
           "t": "NPTEL ఆన్‌లైన్ కోర్సులు - జనవరి 2027 సెమిస్టర్ నమోదు ప్రారంభం",
           "e": "NPTEL online courses - January 2027 semester enrolment is open",
-          "d": "NPTEL (IIT లు నిర్వహించే ఆన్‌లైన్ కోర్సులు) జనవరి 2027 సెమిస్టర్ కోర్సుల నమోదు ప్రారంభమైంది. అధికారిక పేజీలో స్థితి \"Upcoming (Enrollment Open)\". కోర్సు ప్రారంభం 17 జనవరి 2027, నమోదు చివరి తేదీ 25 జనవరి 2027, పరీక్ష నమోదు చివరి తేదీ 11 ఫిబ్రవరి 2027, పరీక్ష తేదీలు 19 మార్చి 2027 నుండి 24 ఏప్రిల్ 2027 మధ్య. కొన్ని కోర్సులు 14 ఫిబ్రవరి 2027న ప్రారంభమవుతాయి - నమోదు 15 ఫిబ్రవరి 2027 వరకు, పరీక్ష నమోదు 11 మార్చి 2027 వరకు. ఈ లిస్టింగ్‌లో కోర్సు ఫీజు ఇవ్వలేదు; పరీక్ష నమోదు విడిగా ఉంటుంది. నమోదు NPTEL సైట్‌లోనే చేయాలి - ఈ యాప్ నమోదు చేయదు.",
-          "de": "NPTEL (online courses run by the IITs) has opened enrolment for the January 2027 semester courses. The official page shows the status \"Upcoming (Enrollment Open)\". Courses start on 17 January 2027, the last date to register is 25 January 2027, the last date for exam registration is 11 February 2027, and the exams run between 19 March 2027 and 24 April 2027. Some courses start on 14 February 2027 - registration until 15 February 2027 and exam registration until 11 March 2027. This listing does not give a course fee; exam registration is separate. Registration happens only on the NPTEL site - this app does not register you.",
+          "d": "NPTEL (IIT లు నిర్వహించే ఆన్‌లైన్ కోర్సులు) జనవరి 2027 సెమిస్టర్ కోర్సుల నమోదు ప్రారంభమైంది. అధికారిక పేజీలో డిసెంబర్ 17, 2026న చూసిన స్థితి \"Upcoming (Enrollment Open)\". కోర్సు ప్రారంభం 17 జనవరి 2027, నమోదు చివరి తేదీ 25 జనవరి 2027, పరీక్ష నమోదు చివరి తేదీ 11 ఫిబ్రవరి 2027, పరీక్ష తేదీలు 19 మార్చి 2027 నుండి 24 ఏప్రిల్ 2027 మధ్య. కొన్ని కోర్సులు 14 ఫిబ్రవరి 2027న ప్రారంభమవుతాయి - నమోదు 15 ఫిబ్రవరి 2027 వరకు, పరీక్ష నమోదు 11 మార్చి 2027 వరకు. ఈ లిస్టింగ్‌లో కోర్సు ఫీజు ఇవ్వలేదు; పరీక్ష నమోదు విడిగా ఉంటుంది. నమోదు NPTEL సైట్‌లోనే చేయాలి - ఈ యాప్ నమోదు చేయదు.",
+          "de": "NPTEL (online courses run by the IITs) has opened enrolment for the January 2027 semester courses. The official page showed the status \"Upcoming (Enrollment Open)\" when checked on 17 December 2026. Courses start on 17 January 2027, the last date to register is 25 January 2027, the last date for exam registration is 11 February 2027, and the exams run between 19 March 2027 and 24 April 2027. Some courses start on 14 February 2027 - registration until 15 February 2027 and exam registration until 11 March 2027. This listing does not give a course fee; exam registration is separate. Registration happens only on the NPTEL site - this app does not register you.",
           "bt": "NPTEL సైట్ తెరవండి",
           "be": "Open the NPTEL site",
           "s": "https://onlinecourses.nptel.ac.in/",
           "sn": "onlinecourses.nptel.ac.in",
-          "u": "16-12-2026"
+          "u": "17-12-2026"
         }
       ]
     },
