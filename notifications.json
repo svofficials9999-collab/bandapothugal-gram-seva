@@ -4,13 +4,13 @@
   "items": [
     {
       "id": "nptel-jan-2027-enrolment",
-      "revision": "r3",
+      "revision": "r4",
       "te": "NPTEL ఆన్‌లైన్ కోర్సులు - జనవరి 2027 సెమిస్టర్ నమోదు ప్రారంభం",
       "en": "NPTEL online courses - January 2027 semester enrolment is open",
       "summaryTe": "NPTEL జనవరి 2027 సెమిస్టర్ నమోదు తెరిచి ఉంది - డిసెంబర్ 17, 2026న అధికారిక పేజీలో చూసిన స్థితి \"Upcoming (Enrollment Open)\". కోర్సు ప్రారంభం 17 జనవరి 2027; నమోదు చివరి తేదీ 25 జనవరి 2027; పరీక్ష నమోదు 11 ఫిబ్రవరి 2027 వరకు; పరీక్షలు 19 మార్చి - 24 ఏప్రిల్ 2027. కొన్ని కోర్సులు 14 ఫిబ్రవరి 2027న మొదలవుతాయి (నమోదు 15 ఫిబ్రవరి 2027 వరకు, పరీక్ష నమోదు 11 మార్చి 2027 వరకు). ఈ లిస్టింగ్‌లో కోర్సు ఫీజు ఇవ్వలేదు; పరీక్ష నమోదు విడిగా ఉంటుంది. నమోదు NPTEL సైట్‌లోనే; ఈ యాప్ నమోదు చేయదు.",
       "summaryEn": "NPTEL January 2027 semester enrolment is open - the official page showed \"Upcoming (Enrollment Open)\" when checked on 17 December 2026. Courses start 17 January 2027; last date to register 25 January 2027; exam registration closes 11 February 2027; exams run 19 March to 24 April 2027. Some courses start on 14 February 2027 (registration until 15 February 2027, exam registration until 11 March 2027). This listing does not give a course fee; exam registration is separate. Registration is on the NPTEL site only; this app does not register you.",
       "source": "https://onlinecourses.nptel.ac.in/",
-      "quote": "Status Upcoming (Enrollment Open) ... Important Dates | Course Starts: 17 Jan 2027(4 weeks) | Enrolment Ends: 25 Jan 2027 | Exam Registration Ends: 11 Feb 2027 | Exam Date: 20 Mar 2027",
+      "quote": "Status Upcoming (Enrollment Open) ... Important Dates Course Starts: 17 Jan 2027(4 weeks) Enrolment Ends: 25 Jan 2027 Exam Registration Ends: 11 Feb 2027",
       "published": "2026-12-16",
       "checked": "2026-12-17",
       "category": "course",
