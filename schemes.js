@@ -1,6 +1,6 @@
 window.GS_DATA = {
-  "built": "17-12-2026",
-  "releaseDate": "17-12-2026",
+  "built": "19-12-2026",
+  "releaseDate": "19-12-2026",
   "village": {
     "te": "బండపోతుగల్ గ్రామం • చిలిపిచెడ్ మండలం • మెదక్ జిల్లా • నార్సాపూర్ నియోజకవర్గం",
     "en": "Bandapothugal village · Chilpched Mandal · Medak district · Narsapur constituency"
